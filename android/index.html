@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="言之有錄 Android App 隱私權政策，說明本機錄音、資料保存、Google 服務與聯絡方式。">
+  <title>隱私權政策｜言之有錄</title>
+  <style>
+    :root { color-scheme: light dark; --paper: #fff; --ink: #172339; --muted: #4d5f75; --blue: #165db8; --line: #dbe4ef; --wash: #edf4fc; }
+    * { box-sizing: border-box; }
+    html { font-size: 100%; scroll-behavior: smooth; }
+    body { margin: 0; color: var(--ink); background: var(--paper); font-family: system-ui, -apple-system, "Noto Sans TC", "Microsoft JhengHei", sans-serif; line-height: 1.85; }
+    main { max-width: 52rem; margin: 0 auto; padding: 3rem 1.5rem 4rem; }
+    header { padding-bottom: 2rem; border-bottom: 1px solid var(--line); }
+    .brand { margin: 0 0 .5rem; color: var(--blue); font-size: 1.125rem; font-weight: 700; }
+    h1 { margin: 0; font-size: clamp(2rem, 6vw, 2.8rem); line-height: 1.35; letter-spacing: -.02em; }
+    h2 { margin: 2rem 0 .6rem; font-size: 1.3rem; line-height: 1.5; }
+    p { margin: .65rem 0; }
+    ul { padding-left: 1.5rem; }
+    li { margin: .4rem 0; }
+    a { color: var(--blue); text-underline-offset: .2em; overflow-wrap: anywhere; }
+    a:focus-visible { outline: 3px solid var(--blue); outline-offset: 4px; border-radius: 2px; }
+    .meta, footer { color: var(--muted); }
+    .meta { margin-top: 1rem; }
+    .contact { margin-top: 2rem; padding: 1.25rem 1.5rem; border-radius: .75rem; background: var(--wash); }
+    .contact h2 { margin-top: 0; }
+    footer { margin-top: 2rem; padding-top: 1.25rem; border-top: 1px solid var(--line); font-size: .9rem; }
+    @media (max-width: 420px) { main { padding: 2rem 1.1rem 3rem; } .contact { padding: 1rem; } }
+    @media (prefers-color-scheme: dark) { :root { --paper: #111b2a; --ink: #edf3fc; --muted: #bbc9dc; --blue: #97c2ff; --line: #33455e; --wash: #1c2e45; } }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    @media print { main { max-width: none; padding: 0; } .contact { border: 1px solid #999; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="brand">言之有錄</p>
+      <h1>隱私權政策</h1>
+      <p class="meta">生效日期 2026 年 12 月 2 日，最後更新 2026 年 12 月 6 日<br>適用於 Android 0.4.0 版本</p>
+      <p>本政策說明「言之有錄」（以下稱本 App）如何存取、使用、保存與分享資料。公開發行名稱為「言之有錄」，支援與隱私問題聯絡信箱為 <a href="mailto:dvlpgdapp@gmail.com">dvlpgdapp@gmail.com</a>。</p>
+    </header>
+
+    <section aria-labelledby="local">
+      <h2 id="local">錄音與會議資料</h2>
+      <p>本 App 的核心功能在您的 Android 裝置上處理資料，包括錄音、匯入的音訊與附件、專案與會議資訊、手動輸入的與會人員資訊、備註、逐字稿、校對草稿與報告。</p>
+      <p>上述內容存放在 App 的本機資料區，用於錄音、播放、整理、編輯、匯出與備份還原。本 App 的開發者沒有接收這些會議內容的後端服務，核心本機功能可直接使用。</p>
+    </section>
+
+    <section aria-labelledby="permissions">
+      <h2 id="permissions">裝置權限與用途</h2>
+      <ul>
+        <li>麥克風用於您主動開始的錄音與試錄。您可以在 Android 設定中調整此權限。</li>
+        <li>錄音前景服務與通知用於在切換畫面或關閉螢幕後維持錄音，並提供錄音狀態與操作。</li>
+        <li>網路用於您主動操作的 Google Drive 授權、資料夾查驗、Google Play 方案查詢，您確認送出的 Google Gemini AI 工作，以及您主動送出的 AI 內容回報。</li>
+        <li>匯入、匯出與備份目的地由您透過 Android 系統介面選擇。匯入的檔案會複製到本機資料區供 App 使用。</li>
+      </ul>
+      <p>與會人員資料由您輸入。錄音及內容中可能包含其他人的個人資料，請於使用前取得適用法律要求的同意或其他合法依據。</p>
+    </section>
+
+    <section aria-labelledby="google">
+      <h2 id="google">Google Drive 與 Google Play</h2>
+      <p>當您選用 Drive 資料夾設定時，Google Play 服務會處理 Google 帳號選擇及授權。本 App 會取得短期存取權杖，以 HTTPS 查驗您選取的資料夾名稱、識別碼、類型及新增檔案權限，並把資料夾名稱與識別碼保存為本機設定。App 不把這個短期權杖寫入本機設定或資料庫。</p>
+      <p>本版正式 App 的 Drive 功能提供授權與資料夾查驗；錄音及會議檔案的直接 Drive 上傳功能尚未開放。您可以在 App 清除所選資料夾，並在 Google 帳戶管理頁撤銷授權。</p>
+      <p>當您主動查詢會員方案時，本 App 會透過 Google Play 帳款程式庫（Google Play Billing Library）向 Google Play 取得方案資訊。本版購買與訂閱啟動流程尚未開放。</p>
+      <p>查詢方案時，Google Play 帳款程式庫會以 HTTPS 將診斷資料傳送給 Google，用於 Google 了解程式庫的使用情形與排除連線問題。內容包括程式庫與 App 的版本、套件名稱、Android 版本、裝置品牌、型號與系統版本資訊、記憶體容量、語系、時區、網路類型、電信業者代碼，以及查詢成功或失敗的紀錄。本 App 的開發者不會收到這些資料，也無法刪除 Google 端的紀錄。不按查詢就不會傳送。</p>
+      <p>Google 對其帳號、商店與服務資料的處理方式，請參閱 <a href="https://policies.google.com/privacy?hl=zh-TW">Google 隱私權政策</a>。</p>
+    </section>
+
+    <section aria-labelledby="ai">
+      <h2 id="ai">AI 功能與追蹤</h2>
+      <p>本 App 提供選用的雲端 AI 逐字稿與會議報告功能，使用 Google Gemini API，並使用您自行申請、輸入的 Gemini API 金鑰。金鑰以 Android Keystore 保護的加密方式保存在您的裝置，本 App 的開發者不會收到金鑰。</p>
+      <ul>
+        <li>轉成逐字稿：在您勾選錄音檔並確認後，App 會以 HTTPS 將所選錄音檔與逐字稿提示詞傳送到 Google Gemini API。錄音檔會上傳到與您金鑰相關的 Gemini 檔案空間供模型讀取，App 會在工作結束後嘗試刪除；Google 端的保存與刪除依 Google 的服務規定。</li>
+        <li>產生會議報告：在您檢視完整外傳內容並確認後，App 會傳送所選的已校對逐字稿與報告模板；您勾選時也會一併傳送與會人員、本次會議備註及同專案較早會議的備註。</li>
+        <li>模型清單：您按下更新模型時，App 會以您的金鑰向 Google 查詢可用模型清單，不會傳送會議內容。</li>
+      </ul>
+      <p>Google 依 <a href="https://ai.google.dev/gemini-api/terms">Gemini API 服務條款</a> 與 <a href="https://policies.google.com/privacy?hl=zh-TW">Google 隱私權政策</a> 處理送出的內容；使用免費方案時，Google 可能使用送出的內容改善其產品，且可能由人工審查員閱讀送出的內容與產生的結果。請勿送出敏感、機密或未取得同意的個人資料。使用 API 產生的費用由金鑰擁有者向 Google 支付。AI 產生的逐字稿與報告可能有錯誤，請在使用前自行核對。</p>
+      <p><strong>回報 AI 內容：</strong>您可以在原始 AI 逐字稿、已完成的 AI 報告或「設定」中使用「回報 AI 內容」，向開發者回報冒犯、錯誤或涉及隱私的 AI 產生內容。按下「送出回報」後，App 才會以 HTTPS 將內容類型、回報原因、您填寫的說明、App 版本與隨機回報編號傳送到開發者的 Google 表單；只有在您勾選時，才會一併傳送該份 AI 內容的開頭（最多 2,000 字，可能含會議內容）。回報不含錄音、Gemini API 金鑰、會議名稱或電子郵件，也不會修改您的逐字稿或報告。回報由開發者在 Google 表單中檢視，用於處理 AI 內容問題，不用於廣告或分析；Google 依 Google 隱私權政策處理表單資料。</p>
+      <p>本版本沒有廣告 SDK、使用分析 SDK 或自動當機回報 SDK。前段所述 Google Play 帳款程式庫的診斷資料，只在您查詢會員方案時傳送給 Google。</p>
+    </section>
+
+    <section aria-labelledby="sharing">
+      <h2 id="sharing">匯出、備份與分享</h2>
+      <p>當您選擇匯出、備份或分享時，選定的內容會寫入您指定的位置，或經 Android 系統分享流程交給您選擇的 App。目的地可能是本機儲存空間、電子郵件或第三方雲端服務；後續處理方式適用該服務的政策與您的設定。</p>
+      <p>您可以自行決定分享對象與目的地。本 App 的本機資料已排除 Android 自動備份；手動建立的備份檔由您保存與管理。</p>
+    </section>
+
+    <section aria-labelledby="retention">
+      <h2 id="retention">資料保存、保護與刪除</h2>
+      <p>App 內容保存在 Android 的應用程式資料區，存取受到作業系統的應用程式隔離機制保護。您若曾保存服務金鑰，App 會使用 Android Keystore 保護的加密方式保存。裝置本身的鎖定、更新與匯出檔案的保護，仍會影響資料安全。</p>
+      <p>您可使用 App 的刪除功能管理內容。系統對仍有引用、進行中工作或待清理項目的內容可能保留必要紀錄，刪除結果以 App 顯示為準。解除安裝或透過 Android 清除 App 儲存空間，會移除 App 的本機資料。</p>
+      <p>已匯出、備份或分享至外部位置的副本，需由您在目的地另行刪除。Google 帳號授權可在 Google 帳戶管理頁撤銷。</p>
+      <p>AI 內容回報保存在開發者的 Google 表單回覆中，處理完成後會刪除，最長保留 12 個月。如需提早刪除，請來信說明送出的大約時間與內容。</p>
+    </section>
+
+    <section aria-labelledby="support">
+      <h2 id="support">支援來信</h2>
+      <p>當您主動以電子郵件聯絡時，支援信箱會收到您的寄件地址、信件內容及您自行附上的資料，用於回覆與處理問題。這些資料會由電子郵件服務保存，並依處理問題、必要後續聯絡及適用法令所需期間保留。您可透過同一信箱提出查詢、更正或刪除來信資料的要求。</p>
+      <p>您可先提供錯誤訊息、App 版本與裝置版本。若需提供檔案，請先選擇適合交付支援窗口的內容。</p>
+    </section>
+
+    <section aria-labelledby="age">
+      <h2 id="age">未成年人與政策更新</h2>
+      <p>本 App 僅供 18 歲以上的使用者使用，不以未成年人為對象。錄音內容可能包含其他人的聲音與資料，請在錄音及送出 AI 工作前取得適用法律要求的同意。</p>
+      <p>產品功能或資料處理方式變動時，我們會更新本頁的內容與日期，並在適用時於 App 提供相應告知。</p>
+    </section>
+
+    <aside class="contact" aria-labelledby="contact">
+      <h2 id="contact">聯絡言之有錄</h2>
+      <p>如有功能、資料處理或隱私問題，請來信 <a href="mailto:dvlpgdapp@gmail.com">dvlpgdapp@gmail.com</a>。</p>
+    </aside>
+    <footer>
+      <p>本頁為公開的隱私權政策網頁。網站託管服務會處理傳送網頁所需的連線資料，其服務說明見 <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub 隱私權聲明</a>。</p>
+    </footer>
+  </main>
+</body>
+</html>
