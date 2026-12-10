@@ -36,7 +36,7 @@
     <header>
       <p class="brand">言之有錄</p>
       <h1>隱私權政策</h1>
-      <p class="meta">生效日期 2026 年 12 月 2 日，最後更新 2026 年 12 月 6 日<br>適用於 Android 0.4.0 及之後的版本</p>
+      <p class="meta">生效日期 2026 年 12 月 2 日，最後更新 2026 年 12 月 10 日<br>適用於 Android 0.4.0 及之後的版本</p>
       <p>本政策說明「言之有錄」（以下稱本 App）如何存取、使用、保存與分享資料。公開發行名稱為「言之有錄」，支援與隱私問題聯絡信箱為 <a href="mailto:dvlpgdapp@gmail.com">dvlpgdapp@gmail.com</a>。</p>
     </header>
 
@@ -60,6 +60,7 @@
     <section aria-labelledby="google">
       <h2 id="google">Google Drive 與 Google Play</h2>
       <p>當您選用 Drive 資料夾設定時，Google Play 服務會處理 Google 帳號選擇及授權。本 App 會取得短期存取權杖，以 HTTPS 查驗您選取的資料夾名稱、識別碼、類型及新增檔案權限，並把資料夾名稱與識別碼保存為本機設定。App 不把這個短期權杖寫入本機設定或資料庫。</p>
+      <p>0.6.0 之後的版本在登入完成時，另以同一個權杖向 Google Drive 讀取該帳號的電子郵件地址，與資料夾設定一起保存在本機，只用於在設定精靈顯示目前登入的帳號。這個地址不會傳給本 App 的開發者，也不包含在 App 的設定備份中；按「登出帳號」或清除資料夾設定時會一併刪除。</p>
       <p>0.4.0 之後的版本另提供「新增資料夾」。當您選用時，App 會在您完成帳號選擇及授權後，以 HTTPS 把您輸入的資料夾名稱送到 Google Drive，在該帳號「我的雲端硬碟」的最上層建立一個資料夾，並把 Drive 回傳的資料夾名稱與識別碼保存為本機設定。資料夾名稱只送到您選擇的 Google 帳號，不會傳給本 App 的開發者；本 App 不會讀取您雲端硬碟中的其他檔案或資料夾。</p>
       <p>正式 App 的 Drive 功能提供授權、資料夾查驗及上述的新增資料夾；錄音及會議檔案的直接 Drive 上傳功能尚未開放。您可以在 App 清除所選資料夾，並在 Google 帳戶管理頁撤銷授權。清除設定不會刪除雲端硬碟上的資料夾；如要刪除，請在 Google 雲端硬碟操作。</p>
       <p>當您主動查詢會員方案時，本 App 會透過 Google Play 帳款程式庫（Google Play Billing Library）向 Google Play 取得方案資訊。本版購買與訂閱啟動流程尚未開放。</p>
